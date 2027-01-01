@@ -4,4 +4,4 @@ printers:
   marlin_repo: MarlinFirmware/Marlin
   config_repo: MarlinFirmware/Configurations
   config_path: config/examples/Creality/Ender-2 Pro/CrealityV423
-  tracked_version: 2.1.2.8
+  tracked_version: 2.1.3.1
